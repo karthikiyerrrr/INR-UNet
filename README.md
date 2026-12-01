@@ -5,7 +5,7 @@ segmentation. INR-UNet pairs a UNet feature encoder (after AtomSegNet) with a LI
 continuous local implicit decoder, so the model can segment atomic-resolution images at
 arbitrary input and output resolutions.
 
-> **Status:** Early development. Interfaces are being scaffolded; model implementation is in progress.
+> **Status:** Model, synthetic data pipeline, training loop, and evaluation are implemented and tested. Trained-model benchmarks are not yet published; development is paused.
 
 ## Installation
 
